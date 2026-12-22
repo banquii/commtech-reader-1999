@@ -5,8 +5,8 @@ These parts are licensed under the Creative Commons Attribution 4.0 Internationa
 license (CC BY 4.0). You may share and change them, also commercially, if you
 credit banquii, link to the license and say what you changed:
 
-  - the documents: README.md, CREDITS.md, CHANGELOG.md, everything in docs/ and
-    wiki/, and the project's GitHub wiki
+  - the documents: README.md, CREDITS.md, CHANGELOG.md, everything in docs/, and
+    the project's GitHub wiki
   - PodDash: poddash/ and the PodDash download in the releases
   - the app's pictures: app/files/ and app/icon_10px.png
 
