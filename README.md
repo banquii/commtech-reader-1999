@@ -6,22 +6,22 @@ A Flipper Zero app that reads Hasbro's 1999 Star Wars Episode I CommTech chips a
 
 ## Why won't my phone or the Flipper's own NFC app scan a CommTech chip?
 
-CommTech chips use the same radio frequency as NFC (13.56 MHz), but they don't speak any NFC language. A phone or an ordinary NFC app asks its usual questions, and the chip doesn't answer. It waits for the wake-up signal of its own reader, then gives one bit of data for each short gap in the radio field.
+CommTech chips use the same radio frequency as NFC (13.56 MHz), but they don't speak typical NFC language. A phone or an ordinary NFC app asks its usual questions, but the chip doesn't answer. It waits for the wake-up signal of its own reader. Which is why you never get anything out of them... Until now!
 
 This app makes the Flipper act like the original reader. There is nothing to solder and nothing to add.
 
-If you want to read about all the nerd stuff, check out the full decoding saga [here](https://banquii.github.io/commtech-reader-1999/).
+If you want to read about all the nerd stuff, [check out the full decoding saga here](https://banquii.github.io/commtech-reader-1999/).
 
 ## What it does
 
 - **Reads** a chip held against the Flipper's back.
-- **Plays** its phrases on the Flipper's speaker. The speech really is on the chip, in about 2 KB.
+- **Plays** its phrases on the Flipper's speaker. The speech data lives on the chip!
 - **Saves** chips to the SD card, so you can play them again without the chip.
 - **Exports** each phrase as a WAV file.
-- **Emulates** a chip: hold the Flipper on an original CommTech reader, and the reader speaks.
+- **Emulates** a chip when you hold the Flipper on an original CommTech reader. 
 
-> ### 🏁 Exclusive download: PodDash
-> Decoding the CommTech reader was fun but challenging. When that first chip finally spoke on the Flipper, I felt like Anakin crossing the finish line at the Boonta Eve Classic. So I made this cute little home screen animation to celebrate solving one of the galaxy's biggest mysteries. You can download it for your Flipper even if you don't want the CommTech app.
+> ### 🏁 Exclusive download: PodDash // a new Flipper Zero desktop animation
+> Decoding the CommTech reader was fun but challenging. When that first chip finally spoke on the Flipper, I felt like Anakin crossing the finish line at the Boonta Eve Classic. So I made this cute little desktop animation to celebrate solving one of the galaxy's biggest mysteries. You can download it for your Flipper even if you don't want the CommTech app.
 >
 > ![PodDash: a dolphin races a podracer across the desert](poddash/PodDash.gif)
 >
@@ -43,7 +43,7 @@ You need a Flipper Zero with an SD card and **Momentum firmware mntm-012**. That
 2. Pick a mode. **Classic** plays one phrase per scan, like the toy. **Advanced** plays them all.
 3. Keep the chip still until it speaks. This takes a few seconds.
 
-Afterwards, **More** has Save, Replay and WAV export, and **Emulate** is for the original reader. To emulate, take the chip away first, then hold the Flipper on the reader. Each press gives one phrase.
+Afterwards, **More** gives you the option to Save, Replay and WAV export. **Emulate** lets you play the chip audio on the original reader using only the Flipper Zero.
 
 **If a read fails:**
 - Move the chip a little, or turn it over, and scan again.
@@ -72,12 +72,12 @@ Afterwards, **More** has Save, Replay and WAV export, and **Emulate** is for the
 
 - The Flipper's tiny speaker limits the sound. For headphones or bigger speakers, export WAV files: they leave out the loudness and treble boost meant for the Flipper.
 - Every chip I own plays, but I don't own all of them. If yours doesn't, please [open an issue](https://github.com/banquii/commtech-reader-1999/issues).
-- I have confirmed emulation on an original reader with three characters: Jar Jar, C-3PO and Captain Tarpals.
+- I have confirmed emulation on an original reader with multiple characters.
 - The app shows a character's name for five chips so far. Others work too, just without a name.
 
 ## Credits and licenses
 
-By **banquii**, with help from Claude Code (aka "Claudia") and Codex (aka "Chat"). [CREDITS.md](CREDITS.md) lists everyone and everything this builds on. Changes between versions are in [CHANGELOG.md](CHANGELOG.md).
+By **banquii**, with help from Claudia (Claude Code) and Chat (Codex). [CREDITS.md](CREDITS.md) lists everyone and everything this builds on. Changes between versions are in [CHANGELOG.md](CHANGELOG.md).
 
 The code is under [GPL-3.0](LICENSE). The writing and pictures, PodDash included, are under [CC BY 4.0](LICENSE-docs).
 
