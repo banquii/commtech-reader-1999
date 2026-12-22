@@ -1,0 +1,21 @@
+# builds
+dist/
+build/
+.ufbt/
+.vscode/
+.sconsign.dblite
+compile_commands.json
+*.fap
+*.elf
+*.o
+__pycache__/
+/chip_file_test
+# chips and recordings: never publish these
+*.ctc
+*.wav
+*.csv
+*.C16
+*.cs8
+*.npz
+# system files
+.DS_Store

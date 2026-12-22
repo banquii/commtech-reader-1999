@@ -1,0 +1,16 @@
+# Copyright (c) 2026 banquii. SPDX-License-Identifier: GPL-3.0-only
+App(
+    appid="commtech_probe",
+    name="CommTech Reader 1999",
+    apptype=FlipperAppType.EXTERNAL,
+    entry_point="commtech_probe_app",
+    requires=["gui", "storage", "notification", "dialogs"],
+    stack_size=4 * 1024,
+    fap_category="NFC",
+    fap_file_assets="files",
+    fap_icon="icon_10px.png",
+    fap_version="1.0",
+    fap_author="banquii",
+    fap_weburl="https://github.com/banquii/commtech-reader-1999",
+    fap_description="Reads a Hasbro CommTech chip and plays its speech",
+)
