@@ -1,6 +1,6 @@
 # Changelog
 
-## 1.0 (not released yet)
+## 1.0 (2026-12-22)
 First public version, for Momentum mntm-012.
 
 - Reads CommTech chips and plays their phrases on the Flipper
