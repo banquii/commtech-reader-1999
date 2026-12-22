@@ -2,8 +2,8 @@
 
 ## Who did what
 - **banquii:** the idea, the hardware, the chips, every oscilloscope and radio recording, all testing by hand and by ear, and the final say on design.
-- **Claude Code (aka "Claudia"), by Anthropic:** analyzed the recordings, worked out the data and speech decoding, and wrote the app and tools.
-- **Codex (aka "Chat"), by OpenAI:** the pictures and animations, made with banquii: the opening podrace, the app's animated screens and PodDash.
+- **Claudia (Claude Code), by Anthropic:** analyzed the recordings, worked out the data and speech decoding, and wrote the app and tools.
+- **Chat (Codex), by OpenAI:** the pictures and animations, made with banquii: the opening podrace, the app's animated screens and PodDash.
 
 ## What this builds on
 - **[Reverse Engineering The Star Wars Commtech Reader](https://web.archive.org/web/20161015082153/http://yuu-desu.tumblr.com/post/151670207393/reverse-engineering-the-star-wars-commtech-reader)** by yuu-desu (2016): the first look inside the reader that I found, with its main parts identified.

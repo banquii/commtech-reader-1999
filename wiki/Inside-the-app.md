@@ -46,7 +46,7 @@ Measured on one Flipper, in KB of 1,000 bytes. The app itself takes about 28 KB.
 | Playing, animated | 88 |
 | Emulating, animated | 82 |
 
-These vary by up to about 15 KB, depending on the Flipper's home screen. The app checks for room before loading a picture, and shows only text if there isn't enough.
+These vary by up to about 15 KB, depending on the Flipper's desktop animation. The app checks for room before loading a picture, and shows only text if there isn't enough.
 
 ## Starting it from a computer
 For testing over USB, in the Flipper's command line:
