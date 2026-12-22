@@ -50,7 +50,7 @@ Afterwards, **More** gives you the option to Save, Replay and WAV export. **Emul
 - Hold it still. The scan picture pauses for a moment during the read, and that's normal.
 - Set **Settings → Read warm-up** to 2 or 3 seconds. Shorter times are less reliable.
 
-**If the reader doesn't answer the Flipper:** check that it's switched on, and try another spot. Position matters a lot.
+**If the reader doesn't answer the Flipper:** Ensure the CommTech chip is out of range of the reader and the Flipper Zero, check that the reader is switched on, and place the Flipper Zero back on the reader. It works best positioned closer to the bottom of the reader, where the antenna is. Position matters a lot.
 
 ## Build it yourself
 
